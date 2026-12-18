@@ -1,0 +1,6 @@
+group,bars,markets,median_spread_c,mean_spread_c,mean_yes_gap_vs_last_c,mean_no_gap_vs_last_c,mean_yes_gap_vs_mid_c,mean_fee_c,mean_yes_hurdle_c,mean_taker_cost_both_sides_c,pct_last_outside_quote,pct_hurdle_ge_3c
+KXHIGHNY,2992,125,1.0,1.37,0.36,1.01,0.68,0.87,1.23,1.54,19.6,8.1
+KXNBAGAME,16353,150,2.0,3.01,0.2,2.81,1.51,1.52,1.72,3.02,20.9,11.5
+KXNCAAFGAME,27089,150,1.0,3.3,0.21,3.1,1.65,1.3,1.51,2.95,17.2,8.8
+KXNFLGAME,42677,150,1.0,2.1,0.15,1.94,1.05,1.42,1.58,2.47,8.6,4.8
+KXNHLGAME,11813,150,2.0,2.38,0.07,2.32,1.19,1.63,1.7,2.82,21.7,8.4

@@ -1,0 +1,5 @@
+group,bars,markets,median_spread_c,mean_spread_c,mean_yes_gap_vs_last_c,mean_no_gap_vs_last_c,mean_yes_gap_vs_mid_c,mean_fee_c,mean_yes_hurdle_c,mean_taker_cost_both_sides_c,pct_last_outside_quote,pct_hurdle_ge_3c
+0-6h,3461,623,1.0,1.09,0.12,0.97,0.54,1.33,1.45,1.88,2.1,1.0
+6-24h,11790,705,1.0,1.15,0.1,1.05,0.57,1.4,1.49,1.97,3.2,1.5
+24-72h,27705,703,1.0,1.55,0.12,1.43,0.77,1.43,1.55,2.2,10.4,4.4
+72h+,57968,539,2.0,3.46,0.22,3.24,1.73,1.41,1.63,3.14,19.9,10.6

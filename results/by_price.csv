@@ -1,0 +1,6 @@
+group,bars,markets,median_spread_c,mean_spread_c,mean_yes_gap_vs_last_c,mean_no_gap_vs_last_c,mean_yes_gap_vs_mid_c,mean_fee_c,mean_yes_hurdle_c,mean_taker_cost_both_sides_c,pct_last_outside_quote,pct_hurdle_ge_3c
+00-15c,5561,273,1.0,1.57,0.48,1.08,0.78,0.55,1.03,1.29,9.6,4.1
+15-35c,20910,354,1.0,2.37,0.51,1.87,1.19,1.34,1.84,2.48,13.1,9.6
+35-65c,44801,538,1.0,2.55,0.21,2.34,1.28,1.69,1.9,2.97,16.2,8.3
+65-85c,23647,375,1.0,2.9,-0.03,2.93,1.45,1.34,1.31,2.83,15.1,6.1
+85-100c,6005,231,1.0,3.18,-0.75,3.93,1.59,0.65,-0.1,2.29,13.6,2.3

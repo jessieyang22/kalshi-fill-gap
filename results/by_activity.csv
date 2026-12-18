@@ -1,0 +1,3 @@
+group,bars,markets,median_spread_c,mean_spread_c,mean_yes_gap_vs_last_c,mean_no_gap_vs_last_c,mean_yes_gap_vs_mid_c,mean_fee_c,mean_yes_hurdle_c,mean_taker_cost_both_sides_c,pct_last_outside_quote,pct_hurdle_ge_3c
+no_trade,28507,638,3.0,4.45,0.14,4.31,2.23,1.46,1.6,3.68,32.8,15.5
+traded,72417,725,1.0,1.84,0.19,1.66,0.92,1.4,1.58,2.32,7.6,4.3

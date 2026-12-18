@@ -1,0 +1,29 @@
+{
+  "bars": 100924,
+  "markets": 725,
+  "median_spread_c": 1.0,
+  "mean_spread_c": 2.58,
+  "mean_yes_gap_vs_last_c": 0.17,
+  "mean_no_gap_vs_last_c": 2.41,
+  "mean_yes_gap_vs_mid_c": 1.29,
+  "mean_fee_c": 1.41,
+  "mean_yes_hurdle_c": 1.59,
+  "mean_taker_cost_both_sides_c": 2.7,
+  "pct_last_outside_quote": 14.7,
+  "pct_hurdle_ge_3c": 7.5,
+  "bars_before_close_total": 110680,
+  "pct_bars_with_two_sided_book": 91.2,
+  "pct_bars_no_trade": 28.2,
+  "idle_pct_last_outside_quote": 32.8,
+  "traded_pct_last_outside_quote": 7.6,
+  "fee_coef": 0.07,
+  "first_close": "2026-11-09",
+  "last_close": "2026-12-18",
+  "series": [
+    "KXHIGHNY",
+    "KXNBAGAME",
+    "KXNCAAFGAME",
+    "KXNFLGAME",
+    "KXNHLGAME"
+  ]
+}
